@@ -1,3 +1,6 @@
+import scentsImg from '../assets/scents-with-benefits.jpg';
+import operationsImg from '../assets/manufacturing-operations.jpg';
+
 export const NAV_LINKS = [
   { label: 'Home', href: '#home', id: 'home' },
   { label: 'About', href: '#about', id: 'about' },
@@ -155,14 +158,23 @@ export const PROJECTS = [
     title: 'Scents with Benefits',
     subtitle: 'Revenue Generation Project – Scented Wax Sachets',
     category: 'Entrepreneurship & Product',
+    image: scentsImg,
+    imageAlt: 'Ankit and team presenting Scents with Benefits scented wax sachets at LPU',
+    imagePosition: 'object-[50%_30%]',
     shortDescription:
       'Developed a scented wax sachet product concept exploring positioning, branding, pricing, revenue generation, and customer feasibility.',
     highlights: [
-      'Developed a scented wax sachet product concept from ideation to market framing.',
-      'Explored product positioning, branding, pricing strategy, and revenue generation.',
-      'Focused on understanding customer preferences and real-world business feasibility.',
+      'Developed a handcrafted, 100% organic soy wax sachet product concept from ideation to campus launch.',
+      'Executed STP analysis, brand identity, pricing (₹230–₹250), and unit economics achieving ₹21,073 revenue and ₹10,827 profit.',
+      'Built digital brand presence on Instagram and validated customer preferences and business feasibility.',
     ],
     tags: ['Product Concept', 'Branding', 'Pricing Strategy', 'Business Feasibility'],
+    report: {
+      title: 'MKTM503 Continuous Assessment Report — Scents with Benefits',
+      meta: 'PDF Document • 12 Pages • Brand & Revenue Report',
+      fileUrl: '/reports/scents-with-benefits-report.pdf',
+      fileName: 'Scents-with-Benefits-Report.pdf',
+    },
     accent: 'blue',
   },
   {
@@ -185,14 +197,23 @@ export const PROJECTS = [
     title: 'Manufacturing Operations Analysis',
     subtitle: 'Industrial Visit – Amritsarian Di Hatti',
     category: 'Operations Management',
+    image: operationsImg,
+    imageAlt: 'On-site manufacturing operations visit at Amritsarian Di Hatti blanket and woollen-cover unit',
+    imagePosition: 'object-[50%_70%]',
     shortDescription:
       'On-site operational study of a blanket and woollen-cover manufacturing facility, diagnosing bottlenecks and improvement avenues.',
     highlights: [
-      'Studied manufacturing operations in a blanket and woollen-cover manufacturing facility.',
-      'Identified production bottlenecks, machinery downtime, workforce shortages, and raw material quality issues.',
-      'Explored practical operational improvement opportunities across the production workflow.',
+      'Studied manufacturing operations at Amritsarian Di Hatti (Miller Ganj, Ludhiana) from raw fabric receipt to dispatch.',
+      'Evaluated capacity utilization (35%), machine utilization, layout wastes, and stitching operator bottlenecks.',
+      'Proposed actionable improvements across process splitting, 5S layout, safety, and Excel/Google Sheets inventory tracking.',
     ],
     tags: ['Industrial Visit', 'Bottleneck Analysis', 'Process Improvement', 'Manufacturing'],
+    report: {
+      title: 'OPRM639 Live Project Report — Amritsarian Di Hatti',
+      meta: 'PDF Document • 30 Pages • Operations Management Report',
+      fileUrl: '/reports/amritsarian-di-hatti-operations-report.pdf',
+      fileName: 'Amritsarian-Di-Hatti-Operations-Report.pdf',
+    },
     accent: 'blue',
   },
   {
