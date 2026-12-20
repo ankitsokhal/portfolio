@@ -178,21 +178,6 @@ export const PROJECTS = [
     accent: 'blue',
   },
   {
-    id: 'rural-urban-consumption',
-    title: 'Rural vs. Urban Consumption Expenditure in India',
-    subtitle: 'Statistical Analysis Project',
-    category: 'Data & Economic Analysis',
-    shortDescription:
-      'Analysed rural and urban household consumption expenditure using MoSPI HCES data and linked findings to retail segmentation strategies.',
-    highlights: [
-      'Analysed rural and urban consumption expenditure using MoSPI HCES data.',
-      'Explored structural consumption patterns and expenditure differences across segments.',
-      'Connected statistical findings directly with retail market segmentation strategies.',
-    ],
-    tags: ['MoSPI HCES', 'Statistical Analysis', 'Market Segmentation', 'Economics'],
-    accent: 'violet',
-  },
-  {
     id: 'manufacturing-operations',
     title: 'Manufacturing Operations Analysis',
     subtitle: 'Industrial Visit – Amritsarian Di Hatti',
@@ -214,6 +199,21 @@ export const PROJECTS = [
       fileUrl: '/reports/amritsarian-di-hatti-operations-report.pdf',
       fileName: 'Amritsarian-Di-Hatti-Operations-Report.pdf',
     },
+    accent: 'violet',
+  },
+  {
+    id: 'rural-urban-consumption',
+    title: 'Rural vs. Urban Consumption Expenditure in India',
+    subtitle: 'Statistical Analysis Project',
+    category: 'Data & Economic Analysis',
+    shortDescription:
+      'Analysed rural and urban household consumption expenditure using MoSPI HCES data and linked findings to retail segmentation strategies.',
+    highlights: [
+      'Analysed rural and urban consumption expenditure using MoSPI HCES data.',
+      'Explored structural consumption patterns and expenditure differences across segments.',
+      'Connected statistical findings directly with retail market segmentation strategies.',
+    ],
+    tags: ['MoSPI HCES', 'Statistical Analysis', 'Market Segmentation', 'Economics'],
     accent: 'blue',
   },
   {
