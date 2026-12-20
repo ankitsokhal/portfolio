@@ -7,19 +7,19 @@ import {
   Sparkles,
   PieChart,
   Truck,
-  Lightbulb,
+  Settings,
 } from 'lucide-react';
 import SectionHeading from './SectionHeading';
 import { INTERESTS } from '../data/portfolioData';
 
 const INTEREST_ICONS = {
-  Entrepreneurship: Rocket,
-  'Business Development': TrendingUp,
-  'Financial Management': Wallet,
-  'Marketing & Branding': Sparkles,
-  'Business Analytics': PieChart,
-  'Operations & Supply Chain': Truck,
-  'Innovation and Product Development': Lightbulb,
+  'Operations & Supply Chain Management': Truck,
+  'Marketing & Brand Strategy': Sparkles,
+  'Process Optimization & Lean Systems': Settings,
+  'Consumer Insights & Market Segmentation': PieChart,
+  'Product Development & Go-To-Market': Rocket,
+  'Business Development & Entrepreneurship': TrendingUp,
+  'Financial & Unit Economics': Wallet,
 };
 
 export default function Interests() {
@@ -31,9 +31,9 @@ export default function Interests() {
     <section id="interests" className="relative py-24 sm:py-28">
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
         <SectionHeading
-          eyebrow="Interests"
-          title="Domains where strategy meets curiosity."
-          subtitle="Select any area below to see how it shapes my academic focus and entrepreneurial roadmap."
+          eyebrow="Domain Focus & Interests"
+          title="Where Operations precision meets Marketing growth."
+          subtitle="Select any focus area below to see how it connects to my coursework and live projects."
         />
 
         <div className="grid gap-6 lg:grid-cols-12 lg:items-stretch">

@@ -96,7 +96,7 @@ export default function Contact() {
         <SectionHeading
           eyebrow="Contact"
           title={CONTACT_INFO.heading}
-          subtitle="Open to meaningful conversations around business strategy, analytics, internships, collaborative ventures, and entrepreneurial ideas."
+          subtitle="Open to Operations Management, Supply Chain, Brand & Marketing Strategy roles, internships, and collaborative business projects."
         />
 
         <div className="grid gap-8 lg:grid-cols-12">

@@ -5,30 +5,36 @@ import {
   LineChart,
   MessageSquare,
   Database,
-  Table2,
   Megaphone,
   Settings,
-  Puzzle,
   Users,
-  Presentation,
   Rocket,
+  Gauge,
+  Layers,
+  Target,
+  Share2,
 } from 'lucide-react';
 import SectionHeading from './SectionHeading';
 import { SKILLS } from '../data/portfolioData';
 
 const SKILL_ICONS = {
-  'Business Strategy': Briefcase,
-  'Financial Analysis': LineChart,
-  'Business Communication': MessageSquare,
-  'Data Analysis': Database,
-  'Microsoft Excel': Table2,
-  'Marketing Fundamentals': Megaphone,
   'Operations Management': Settings,
-  'Problem Solving': Puzzle,
-  'Leadership & Teamwork': Users,
-  'Presentation Skills': Presentation,
-  Entrepreneurship: Rocket,
+  'Bottleneck & Capacity Analysis': Gauge,
+  'Lean Principles & 5S Layout': Layers,
+  'Demand Forecasting & Supply Chain': TrendingIconFallback,
+  'Marketing & Brand Strategy': Megaphone,
+  'STP & Market Segmentation': Target,
+  'Pricing & Go-To-Market (GTM)': Rocket,
+  'Digital & Social Engagement': Share2,
+  'Data Analysis & MS Excel': Database,
+  'Financial Ratio Analysis': LineChart,
+  'Business Communication & Presentations': MessageSquare,
+  'Problem Solving & Entrepreneurship': Users,
 };
+
+function TrendingIconFallback(props) {
+  return <LineChart {...props} />;
+}
 
 const CATEGORIES = ['All', ...new Set(SKILLS.map((skill) => skill.category))];
 
@@ -44,9 +50,9 @@ export default function Skills() {
     <section id="skills" className="relative py-24 sm:py-28">
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
         <SectionHeading
-          eyebrow="Skills & Expertise"
-          title="Analytical depth paired with managerial execution."
-          subtitle="Core business, financial, operational, and leadership competencies developed through economics training, MBA coursework, and practical projects."
+          eyebrow="Capabilities & Domain Expertise"
+          title="Operations and Marketing competencies backed by execution."
+          subtitle="Structured around my core MBA domains—Operations & Supply Chain and Marketing & Brand Strategy—alongside analytical and leadership skills, without invented percentages."
         />
 
         {/* Interactive Category Filter */}
@@ -80,6 +86,8 @@ export default function Skills() {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {visibleSkills.map((skill, idx) => {
             const Icon = SKILL_ICONS[skill.name] || Briefcase;
+            const isMarketing = skill.category === 'Marketing';
+
             return (
               <motion.div
                 key={skill.name}
@@ -97,7 +105,13 @@ export default function Skills() {
               >
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex items-center gap-3.5">
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-blue-400 transition-colors group-hover:border-blue-400/40 group-hover:text-blue-300">
+                    <div
+                      className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] transition-colors ${
+                        isMarketing
+                          ? 'text-violet-400 group-hover:border-violet-400/40 group-hover:text-violet-300'
+                          : 'text-blue-400 group-hover:border-blue-400/40 group-hover:text-blue-300'
+                      }`}
+                    >
                       <Icon className="h-5 w-5" strokeWidth={1.75} />
                     </div>
                     <div>

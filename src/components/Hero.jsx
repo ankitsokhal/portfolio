@@ -78,6 +78,23 @@ export default function Hero() {
               {HERO_DATA.introduction}
             </motion.p>
 
+            {/* Primary Domain Keyword Pills */}
+            <motion.div
+              initial={prefersReducedMotion ? { opacity: 1 } : { opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.55, delay: 0.6, ease: [0.22, 1, 0.36, 1] }}
+              className="mt-6 flex flex-wrap gap-2"
+            >
+              {HERO_DATA.domainTags.map((tag) => (
+                <span
+                  key={tag}
+                  className="rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1 text-xs font-medium text-zinc-300"
+                >
+                  {tag}
+                </span>
+              ))}
+            </motion.div>
+
             {/* CTA Buttons */}
             <motion.div
               initial={prefersReducedMotion ? { opacity: 1 } : { opacity: 0, y: 18 }}
@@ -114,7 +131,7 @@ export default function Hero() {
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <Briefcase className="h-3.5 w-3.5 text-violet-400/80" />
-                Economics &amp; Business Strategy
+                Operations Management &amp; Marketing Strategy
               </span>
             </motion.div>
           </div>
@@ -159,7 +176,7 @@ export default function Hero() {
             <div className="mt-5 inline-flex items-center gap-3 rounded-full border border-white/10 bg-[#121212]/80 px-4 py-2 backdrop-blur-md shadow-glass">
               <Sparkles className="h-3.5 w-3.5 text-violet-400" />
               <span className="text-xs font-medium text-zinc-200">
-                MBA &bull; Strategy &amp; Ventures
+                MBA &bull; Operations &amp; Marketing
               </span>
             </div>
           </motion.div>
@@ -173,8 +190,8 @@ export default function Hero() {
           className="mt-14 flex justify-center lg:mt-16"
         >
           <a
-            href="#about"
-            aria-label="Scroll to About section"
+            href="#impact"
+            aria-label="Scroll to Impact section"
             className="group flex flex-col items-center gap-2 text-xs font-medium uppercase tracking-[0.22em] text-zinc-500 transition-colors hover:text-zinc-200"
           >
             <span>Scroll</span>

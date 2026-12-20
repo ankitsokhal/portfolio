@@ -1,22 +1,22 @@
 import { motion } from 'framer-motion';
-import { GraduationCap, Compass, Lightbulb, Rocket } from 'lucide-react';
+import { Settings, Megaphone, GraduationCap, Rocket } from 'lucide-react';
 import SectionHeading from './SectionHeading';
 import { ABOUT_HIGHLIGHTS } from '../data/portfolioData';
 
 const ICON_MAP = {
+  operations: Settings,
+  marketing: Megaphone,
   foundation: GraduationCap,
-  mba: Compass,
-  mindset: Lightbulb,
   ambition: Rocket,
 };
 
 const CORE_DOMAINS = [
-  'Business Strategy',
-  'Finance',
-  'Marketing',
-  'Operations',
-  'Analytics',
-  'Entrepreneurship',
+  'Operations & Supply Chain',
+  'Brand & Marketing Strategy',
+  'Process & Lean (5S)',
+  'STP & Positioning',
+  'Capacity Planning',
+  'Go-To-Market & Pricing',
 ];
 
 export default function About() {
@@ -25,8 +25,8 @@ export default function About() {
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
         <SectionHeading
           eyebrow="About Me"
-          title="Bridging economic thinking with practical business leadership."
-          subtitle="From studying Economics at Punjabi University, Patiala to pursuing an MBA at Lovely Professional University, I focus on turning analytical insights into actionable ventures."
+          title="Aligning operational discipline with customer-centric marketing."
+          subtitle="From studying Economics at Punjabi University, Patiala to pursuing an MBA at Lovely Professional University, I specialize in Operations Management and Marketing Strategy."
         />
 
         {/* Narrative Intro Banner */}
@@ -46,18 +46,21 @@ export default function About() {
                 <span className="font-medium text-white">
                   Lovely Professional University (LPU)
                 </span>
-                , I combine macroeconomic perspective with hands-on management training.
+                , my primary focus sits at the intersection of{' '}
+                <span className="font-medium text-blue-300">Operations Management</span> and{' '}
+                <span className="font-medium text-violet-300">Marketing Strategy</span>.
               </p>
               <p className="mt-4 text-base leading-relaxed text-zinc-400">
-                I am deeply passionate about continuous learning, structured problem-solving, and
-                developing practical business skills—guided by a long-term ambition to build and
-                manage my own enterprise.
+                On the operations side, I focus on process mapping, bottleneck diagnosis, capacity
+                utilization, lean 5S workflows, and demand forecasting. On the marketing side, I
+                execute STP positioning, brand storytelling, masstige pricing, and revenue-focused
+                go-to-market campaigns—with a long-term goal to build and scale my own venture.
               </p>
             </div>
 
             <div className="lg:col-span-4">
               <p className="mb-3 text-xs font-medium uppercase tracking-[0.18em] text-zinc-400">
-                Core Areas of Interest
+                Primary Domain Pillars
               </p>
               <div className="flex flex-wrap gap-2">
                 {CORE_DOMAINS.map((domain) => (
@@ -76,7 +79,7 @@ export default function About() {
         {/* Interactive Bento Cards */}
         <div className="grid gap-5 md:grid-cols-2">
           {ABOUT_HIGHLIGHTS.map((item, idx) => {
-            const Icon = ICON_MAP[item.id] || Compass;
+            const Icon = ICON_MAP[item.id] || Settings;
             const isBlue = item.accent === 'blue';
 
             return (

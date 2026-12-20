@@ -5,6 +5,7 @@ import CustomCursor from './components/CustomCursor';
 import AmbientBackground from './components/AmbientBackground';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import ImpactMetrics from './components/ImpactMetrics';
 import About from './components/About';
 import Education from './components/Education';
 import Skills from './components/Skills';
@@ -57,6 +58,7 @@ export default function App() {
           className="relative z-10"
         >
           <Hero />
+          <ImpactMetrics />
           <About />
           <Education />
           <Skills />

@@ -67,9 +67,14 @@ export default function Navbar() {
               className="absolute -bottom-0.5 -right-0.5 h-2 w-2 rounded-full bg-gradient-to-tr from-blue-500 to-violet-500"
             />
           </div>
-          <span className="hidden text-sm font-medium tracking-tight text-zinc-300 transition-colors group-hover:text-white sm:inline-block">
-            Ankit
-          </span>
+          <div className="hidden sm:flex flex-col">
+            <span className="text-sm font-semibold leading-tight tracking-tight text-zinc-200 transition-colors group-hover:text-white">
+              Ankit
+            </span>
+            <span className="text-[10px] font-medium uppercase tracking-[0.14em] text-blue-300/80">
+              Operations &amp; Marketing
+            </span>
+          </div>
         </a>
 
         {/* Desktop Nav */}

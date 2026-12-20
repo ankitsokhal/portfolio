@@ -20,8 +20,8 @@ export default function Education() {
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
         <SectionHeading
           eyebrow="Education"
-          title="Academic foundation in economics and management."
-          subtitle="A structured progression from quantitative economic analysis to cross-functional MBA training."
+          title="Academic foundation in economics, operations, and marketing."
+          subtitle="A structured progression from quantitative economic analysis to cross-functional MBA specialization in Operations and Marketing."
         />
 
         <div ref={containerRef} className="relative pl-8 sm:pl-12">
